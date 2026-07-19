@@ -4,6 +4,7 @@ Welcome to the **OM Glass Sliding & Windows** official website project.
 
 ## 📖 Overview
 This project is a complete digital presence and business website for **OM Glass Sliding & Windows**, a trusted glass and aluminum business based in Nannaj, Jamkhed, Maharashtra. The website showcases the business's services, products, and provides contact information for potential customers. It is designed with a premium, clean aesthetic and is fully localized (Marathi & English) to cater to the local demographic.
+<img width="1349" height="595" alt="image" src="https://github.com/user-attachments/assets/918e6c87-5149-4ba1-ac7e-d7a8d0d030fd" />
 
 ## 🚀 Key Features & Developed Pages
 
